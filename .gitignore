@@ -1,0 +1,26 @@
+# Environment
+.env
+.vm-ip
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OCI CLI
+.oci/
